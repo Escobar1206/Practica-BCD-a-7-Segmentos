@@ -9,12 +9,14 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project implements a 1-bit full adder using
+combinational logic gates designed in Wokwi.
 
 ## How to test
 
-Explain how to use your project
+Set the input pins according to the truth table
+and verify the corresponding output values.
 
 ## External hardware
-
+No external hardware is required for simulation.
 List external hardware used in your project (e.g. PMOD, LED display, etc), if any
