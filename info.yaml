@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     0       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        "BCD A 7 SEGMENTOS"      # Project title
+  wokwi_id:     482170674814496769       # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title:        "FULL Adder"      # Project title
   author:       "LEONARDO ESCOBAR HERNÁNDEZ"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "BCD A 7 SEGMENTOS"      # One line description of what your project does
+  description:  "Sumador completo de 1 bit"      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
